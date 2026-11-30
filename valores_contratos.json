@@ -153,6 +153,13 @@
   "mensal": null,
   "recorrente": false
  },
+ "5fcc3428-6ca8-47e6-9bb4-f2e49bcb56e1": {
+  "doc": "Contrato LaraTAX - SHEILA CAROLINA DOS SANTOS BEZERRA SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+  "implantacao": 0.0,
+  "lido_em": "2026-11-30",
+  "mensal": 3160.0,
+  "recorrente": true
+ },
  "6079bb7d-ca4d-4276-84f9-8f1ebc2f109f": {
   "doc": "Contrato LaraTAX - MARCO BAJARUNAS SOCIEDADE INDIVIDUAL DE ADVOCACIA",
   "implantacao": 0.0,
