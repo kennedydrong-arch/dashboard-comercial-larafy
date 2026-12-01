@@ -90,6 +90,13 @@
   "mensal": null,
   "recorrente": false
  },
+ "330c5b92-a75a-4000-a3b2-d99d1647e2aa": {
+  "doc": "Contrato LaraTAX - MEIRELLES COSTA SOCIEDADE DE ADVOGADOS",
+  "implantacao": 0.0,
+  "lido_em": "2026-12-01",
+  "mensal": 3160.0,
+  "recorrente": true
+ },
  "3739ac53-e388-4e51-abba-56139e0b1684": {
   "doc": "TopRank - Contrato Consultoria e Contabilidade",
   "implantacao": 0.0,
