@@ -391,6 +391,13 @@
   "mensal": 2160.0,
   "recorrente": true
  },
+ "cbf1366f-209e-4de9-865d-d45a623b5ff3": {
+  "doc": "Contrato LaraTAX - FERREIRA NETO, DECOTE E LEMOS ADVOGADOS ASSOCIADOS",
+  "implantacao": 7200.0,
+  "lido_em": "2026-12-11",
+  "mensal": 3160.0,
+  "recorrente": true
+ },
  "d0e9bf6d-d655-4e90-9d87-a0e210f38b85": {
   "doc": "Contrato LaraTAX - CAPITAL CONSULTORIA E GESTAO EMPRESARIAL LTDA",
   "implantacao": 7000.0,
